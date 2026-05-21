@@ -1,0 +1,4 @@
+node_modules/
+.vercel/
+*.original
+recover.ps1
