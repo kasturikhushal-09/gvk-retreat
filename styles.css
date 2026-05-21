@@ -1533,6 +1533,8 @@ h1, h2, h3, h4, h5, h6 {
 }
 
 /* ===== 26. Responsive Breakpoints ===== */
+
+/* --- Tablet landscape & small desktops --- */
 @media (max-width: 1024px) {
   .hero h1 { font-size: 3.5rem; }
   .section-title { font-size: 2.5rem; }
@@ -1543,12 +1545,20 @@ h1, h2, h3, h4, h5, h6 {
   .distance-cards { grid-template-columns: repeat(2, 1fr); }
   .bento-grid { grid-template-columns: 1fr; }
   .bento-cell-intro { grid-template-columns: 1fr; }
-  .calc-grid { grid-template-columns: 1fr 1fr; }
   .host-faq-grid { grid-template-columns: 1fr; }
   .footer-top { grid-template-columns: 1fr 1fr; }
 }
 
+/* --- Tablet portrait & large phones --- */
 @media (max-width: 768px) {
+  /* Navbar mobile */
+  .navbar { top: 8px; }
+  .nav-container-floating {
+    border-radius: 16px;
+    padding: 10px 16px;
+    margin: 0 12px;
+  }
+  .nav-logo { font-size: 1.1rem; }
   .hamburger { display: flex; }
   .nav-links {
     position: fixed;
@@ -1573,33 +1583,230 @@ h1, h2, h3, h4, h5, h6 {
   .nav-links a {
     font-size: 1.2rem;
   }
-  .hero h1 { font-size: 2.8rem; }
-  .hero-content p { font-size: 1rem; }
-  .section-title { font-size: 2.2rem; }
-  .amenities-grid { grid-template-columns: repeat(2, 1fr); }
-  .gallery-grid { grid-template-columns: repeat(2, 1fr); }
-  .experience-cards { grid-template-columns: 1fr 1fr; }
-  .calc-grid { grid-template-columns: 1fr; }
-  .counter-grid { grid-template-columns: repeat(2, 1fr); }
+
+  /* Hero mobile */
+  .hero { min-height: 85vh; }
+  .hero h1 { font-size: 2.5rem; }
+  .hero-content p { font-size: 0.95rem; padding: 0 8px; }
+  .hero-grid { padding: 100px 0 60px; }
+  .hero-badge { font-size: 0.78rem; padding: 6px 14px; }
+  .hero-buttons { flex-direction: column; align-items: center; gap: 12px; }
+  .hero-buttons .btn { width: 100%; max-width: 280px; justify-content: center; }
+
+  /* Section titles */
+  .section-title { font-size: 2rem; }
+  .section-subtitle { font-size: 0.92rem; margin-bottom: 36px; padding: 0 8px; }
+  .section-label { font-size: 0.7rem; letter-spacing: 2px; }
+
+  /* All sections reduce padding */
+  .bento-section,
+  .amenities,
+  .gallery,
+  .testimonials,
+  .experiences,
+  .host-faq-section,
+  .location,
+  .cta-section { padding: 64px 0; }
+
+  /* Bento intro */
+  .bento-cell-intro { grid-template-columns: 1fr; }
+  .bento-intro-visual img { height: 200px; }
+  .bento-cell { padding: 24px; }
+
+  /* Amenities */
+  .amenities-grid { grid-template-columns: repeat(2, 1fr); gap: 14px; }
+  .amenity-item { padding: 24px 12px; }
+  .amenity-icon { font-size: 1.6rem; }
+  .amenity-item span { font-size: 0.82rem; }
+
+  /* Gallery */
+  .gallery-grid { grid-template-columns: repeat(2, 1fr); gap: 12px; }
+
+  /* Stats counter */
+  .stats-counter { padding: 40px 0; }
+  .counter-grid { grid-template-columns: repeat(2, 1fr); gap: 16px; }
+  .counter-number { font-size: 2.5rem; }
+  .counter-suffix { font-size: 1.1rem; }
+
+  /* Testimonials */
+  .testimonial-card { padding: 24px 16px; }
+  .testimonial-text { font-size: 0.95rem; }
+  .carousel-btn { width: 38px; height: 38px; font-size: 1.2rem; }
+
+  /* Experiences */
+  .experience-cards { grid-template-columns: 1fr 1fr; gap: 16px; }
+  .exp-img { height: 140px; }
+  .exp-content { padding: 16px; }
+  .exp-content h4 { font-size: 1.05rem; }
+  .exp-content p { font-size: 0.82rem; }
+
+  /* Host & FAQ */
+  .host-faq-grid { grid-template-columns: 1fr; gap: 24px; }
+  .host-card-bento { padding: 28px; }
+
+  /* Location */
+  .distance-cards { grid-template-columns: repeat(2, 1fr); gap: 14px; }
+  .distance-card { padding: 20px 14px; }
+  .map-wrapper iframe { height: 280px; }
+
+  /* CTA */
+  .cta-section h2 { font-size: 1.8rem; }
+  .cta-section p { font-size: 0.92rem; padding: 0 8px; }
+
+  /* Footer */
+  .footer { padding: 48px 0 0; }
   .footer-top { grid-template-columns: 1fr; gap: 28px; }
+
+  /* Drawer full width */
   .drawer-content { width: 100%; padding: 36px 24px; }
+
+  /* Toast */
+  .toast-notification { right: 12px; left: 12px; max-width: none; top: 70px; }
+
+  /* WhatsApp & back-to-top spacing */
+  .whatsapp-float { width: 50px; height: 50px; bottom: 20px; right: 16px; }
+  .back-to-top { bottom: 80px; right: 16px; width: 42px; height: 42px; }
 }
 
+/* --- Small phones --- */
 @media (max-width: 480px) {
-  .hero { min-height: 90vh; }
-  .hero h1 { font-size: 2.2rem; }
-  .hero-grid { padding: 100px 0 60px; }
-  .hero-buttons { flex-direction: column; align-items: center; }
-  .section-title { font-size: 1.8rem; }
-  .section-subtitle { font-size: 0.95rem; }
-  .amenities-grid { grid-template-columns: repeat(2, 1fr); gap: 12px; }
-  .amenity-item { padding: 20px 12px; }
-  .gallery-grid { grid-template-columns: 1fr; }
-  .experience-cards { grid-template-columns: 1fr; }
-  .counter-grid { grid-template-columns: 1fr 1fr; gap: 16px; }
-  .distance-cards { grid-template-columns: 1fr 1fr; }
-  .bento-cell { padding: 24px; }
-  .nav-container-floating { padding: 10px 20px; }
-  .cta-section h2 { font-size: 1.8rem; }
-  .btn-lg { padding: 14px 28px; font-size: 0.85rem; }
+  .container { padding: 0 16px; }
+  .nav-container-floating { 
+    border-radius: 14px; 
+    padding: 8px 14px;
+    margin: 0 8px;
+  }
+  .nav-logo { font-size: 1rem; }
+
+  /* Hero */
+  .hero { min-height: 80vh; }
+  .hero h1 { font-size: 2rem; }
+  .hero-content p { font-size: 0.88rem; }
+  .hero-grid { padding: 90px 0 48px; }
+  .hero-badge { font-size: 0.72rem; gap: 6px; }
+  .btn-lg { padding: 14px 28px; font-size: 0.82rem; }
+  .btn { padding: 12px 24px; font-size: 0.82rem; }
+
+  /* Section titles */
+  .section-title { font-size: 1.7rem; }
+  .section-subtitle { font-size: 0.88rem; margin-bottom: 28px; }
+
+  /* Reduce section padding further */
+  .bento-section,
+  .amenities,
+  .gallery,
+  .testimonials,
+  .experiences,
+  .host-faq-section,
+  .location,
+  .cta-section { padding: 48px 0; }
+
+  /* Bento */
+  .bento-cell { padding: 20px; border-radius: var(--radius); }
+  .bento-intro-text h3 { font-size: 1.3rem; }
+  .bento-intro-text p { font-size: 0.88rem; }
+  .bento-intro-visual img { height: 180px; }
+
+  /* Amenities 2-column compact */
+  .amenities-grid { grid-template-columns: repeat(2, 1fr); gap: 10px; }
+  .amenity-item { padding: 18px 10px; border-radius: var(--radius-sm); }
+  .amenity-icon { font-size: 1.4rem; margin-bottom: 8px; }
+  .amenity-item span { font-size: 0.78rem; }
+
+  /* Gallery single column */
+  .gallery-grid { grid-template-columns: 1fr 1fr; gap: 10px; }
+  .gallery-item { border-radius: var(--radius-sm); }
+
+  /* Stats */
+  .counter-grid { grid-template-columns: 1fr 1fr; gap: 12px; }
+  .counter-item { padding: 12px; }
+  .counter-number { font-size: 2.2rem; }
+  .counter-suffix { font-size: 1rem; }
+  .counter-item p { font-size: 0.78rem; }
+
+  /* Testimonials */
+  .testimonial-carousel { margin-top: 28px; }
+  .testimonial-card { padding: 20px 12px; }
+  .testimonial-stars { font-size: 1.2rem; }
+  .testimonial-text { font-size: 0.88rem; line-height: 1.7; }
+  .testimonial-author strong { font-size: 0.9rem; }
+  .testimonial-author span { font-size: 0.75rem; }
+  .author-avatar { width: 40px; height: 40px; font-size: 1rem; }
+
+  /* Experience cards single column */
+  .experience-cards { grid-template-columns: 1fr; gap: 16px; }
+  .exp-img { height: 160px; }
+  .exp-content { padding: 18px; }
+
+  /* Host card */
+  .host-card-bento { padding: 20px; }
+  .host-avatar { width: 52px; height: 52px; font-size: 1.2rem; }
+  .host-meta h3 { font-size: 1.05rem; }
+  .host-bio { font-size: 0.88rem; }
+  .host-stats-row { gap: 8px; }
+  .host-stat-box { padding: 12px 8px; }
+  .host-stat-box strong { font-size: 1.2rem; }
+  .host-stat-box span { font-size: 0.72rem; }
+  .host-verifications { gap: 6px; }
+  .host-verifications span { font-size: 0.72rem; padding: 5px 10px; }
+
+  /* FAQ */
+  .faq-question { font-size: 0.95rem; padding: 16px 0; }
+  .faq-answer p { font-size: 0.88rem; }
+
+  /* Location */
+  .distance-cards { grid-template-columns: 1fr 1fr; gap: 10px; }
+  .distance-card { padding: 16px 10px; border-radius: var(--radius-sm); }
+  .d-icon { font-size: 2rem; margin-bottom: 8px; }
+  .distance-card h4 { font-size: 0.92rem; }
+  .distance-card p { font-size: 0.78rem; }
+  .map-wrapper { border-radius: var(--radius); }
+  .map-wrapper iframe { height: 220px; }
+
+  /* CTA */
+  .cta-urgency { font-size: 0.78rem; padding: 6px 16px; }
+  .cta-section h2 { font-size: 1.5rem; }
+  .cta-section p { font-size: 0.88rem; }
+  .cta-reassurance { font-size: 0.78rem; }
+
+  /* Footer */
+  .footer { padding: 36px 0 0; }
+  .footer-logo { font-size: 1.3rem; }
+  .footer-brand p { font-size: 0.82rem; }
+  .footer-col h4 { font-size: 1rem; margin-bottom: 12px; }
+  .footer-col a { font-size: 0.82rem; }
+  .footer-bottom p { font-size: 0.75rem; }
+
+  /* Loader */
+  .loader-logo { font-size: 2rem; }
+
+  /* Lightbox */
+  .lightbox-overlay img { max-width: 95%; }
+  .lightbox-close { top: 12px; right: 12px; width: 40px; height: 40px; font-size: 1.6rem; }
+
+  /* Drawer */
+  .drawer-content { padding: 28px 18px; }
+  .drawer-body h3 { font-size: 1.3rem; }
+  .drawer-body p { font-size: 0.88rem; }
+
+  /* Floating buttons */
+  .whatsapp-float { width: 48px; height: 48px; bottom: 16px; right: 14px; }
+  .whatsapp-float svg { width: 22px; height: 22px; }
+  .back-to-top { bottom: 72px; right: 14px; width: 40px; height: 40px; }
+}
+
+/* --- Extra small phones (e.g. iPhone SE) --- */
+@media (max-width: 360px) {
+  .hero h1 { font-size: 1.7rem; }
+  .hero-content p { font-size: 0.82rem; }
+  .section-title { font-size: 1.5rem; }
+  .amenities-grid { gap: 8px; }
+  .amenity-item { padding: 14px 8px; }
+  .amenity-icon { font-size: 1.2rem; }
+  .amenity-item span { font-size: 0.72rem; }
+  .gallery-grid { grid-template-columns: 1fr; gap: 12px; }
+  .counter-number { font-size: 1.8rem; }
+  .host-profile-header { flex-direction: column; text-align: center; }
+  .host-stats-row { grid-template-columns: repeat(3, 1fr); gap: 6px; }
+  .distance-cards { grid-template-columns: 1fr; }
 }
