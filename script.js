@@ -78,6 +78,15 @@ const revealObserver = new IntersectionObserver((entries) => {
 
 revealElements.forEach(el => revealObserver.observe(el));
 
+// Gallery-specific reveal with side transitions
+const galleryRevealItems = document.querySelectorAll('.gallery .gallery-item.reveal');
+galleryRevealItems.forEach((item, index) => {
+  const direction = index % 2 === 0 ? 'from-left' : 'from-right';
+  item.classList.add(direction);
+  item.style.transitionDelay = `${index * 120}ms`;
+  console.log(`Gallery item ${index}: ${direction} with delay ${index * 120}ms`);
+});
+
 // ===== 5. Gallery Filter System =====
 const filterBtns = document.querySelectorAll('.filter-btn');
 const galleryItems = document.querySelectorAll('.gallery-item');
